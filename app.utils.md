@@ -420,8 +420,11 @@ position:
 ##### jQuery JavaScript Library
 
 links: [https://jquery.com/](https://jquery.com/)
+
 license: MIT license <https://jquery.org/license>
+
 copyright: Copyright JS Foundation and other contributors
+
 
 ```js
 <Function>
@@ -452,8 +455,11 @@ position:
 ##### jQuery JavaScript Library
 
 links: [https://jquery.com/](https://jquery.com/)
+
 license: MIT license <https://jquery.org/license>
+
 copyright: Copyright JS Foundation and other contributors
+
 
 ```js
 <Function>

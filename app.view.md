@@ -360,6 +360,7 @@ position:
 
 links: [https://gist.github.com/rproenca/64781c6a1329b48a455b645d361a9aa3](https://gist.github.com/rproenca/64781c6a1329b48a455b645d361a9aa3)
 
+
 ```js
 <Function>
 ```
@@ -425,7 +426,7 @@ returns:
 ```
 
 position: 
-- [src/appe/src/js/view.js](https://github.com/loltgt/appe/blob/master/src/appe/src/js/view.js)   line: [1682](https://github.com/loltgt/appe/blob/master/src/appe/src/js/view.js#L1682)
+- [src/appe/src/js/view.js](https://github.com/loltgt/appe/blob/master/src/appe/src/js/view.js)   line: [1680](https://github.com/loltgt/appe/blob/master/src/appe/src/js/view.js#L1680)
 
 
  
@@ -454,7 +455,7 @@ arguments:
 returns.
 
 position: 
-- [src/appe/src/js/view.js](https://github.com/loltgt/appe/blob/master/src/appe/src/js/view.js)   line: [1716](https://github.com/loltgt/appe/blob/master/src/appe/src/js/view.js#L1716)
+- [src/appe/src/js/view.js](https://github.com/loltgt/appe/blob/master/src/appe/src/js/view.js)   line: [1714](https://github.com/loltgt/appe/blob/master/src/appe/src/js/view.js#L1714)
 
 
  

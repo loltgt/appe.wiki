@@ -13,7 +13,7 @@ arguments:
 ```
 
 position: 
-- [src/appe/src/js/index.js](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js)   line: [397](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js#L397)
+- [src/appe/src/js/index.js](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js)   line: [396](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js#L396)
 
 
  
@@ -32,7 +32,7 @@ arguments:
 ```
 
 position: 
-- [src/appe/src/js/index.js](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js)   line: [405](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js#L405)
+- [src/appe/src/js/index.js](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js)   line: [404](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js#L404)
 
 
  
@@ -51,7 +51,7 @@ arguments:
 ```
 
 position: 
-- [src/appe/src/js/index.js](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js)   line: [413](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js#L413)
+- [src/appe/src/js/index.js](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js)   line: [412](https://github.com/loltgt/appe/blob/master/src/appe/src/js/index.js#L412)
 
 
  
